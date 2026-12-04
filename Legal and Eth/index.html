@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Who controls the data? Player tracking in the GAA</title>
+  <meta name="description" content="Legal and ethical challenges of player tracking and performance software in the GAA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#top">Who controls the data?</a>
+  <nav aria-label="Sections">
+    <ul>
+      <li><a href="#intro">Introduction</a></li>
+      <li><a href="#technology">Technology</a></li>
+      <li><a href="#law">The law</a></li>
+      <li><a href="#control">Control</a></li>
+      <li><a href="#players">Players</a></li>
+      <li><a href="#ethics">Ethics</a></li>
+      <li><a href="#conclusion">Conclusion</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Who controls the data?</h1>
+      <p class="hero-sub">Legal and ethical challenges of player tracking and performance software in the GAA.</p>
+      <p class="hero-question">When a player hands over their performance data, who should control it: the player, the club, the county or the technology provider?</p>
+      <a class="button" href="#intro">Start reading</a>
+    </div>
+
+    <!-- Pitch with a GPS trace. Replace the path with a real trace later if you get one. -->
+    <svg class="pitch" viewBox="0 0 800 520" role="img" aria-label="Outline of a Gaelic football pitch with a GPS trace of one player's run">
+      <g class="pitch-lines" fill="none">
+        <rect x="20" y="20" width="760" height="480"/>
+        <line x1="400" y1="20" x2="400" y2="500"/>
+        <line x1="108" y1="20" x2="108" y2="500"/>
+        <line x1="692" y1="20" x2="692" y2="500"/>
+        <line x1="212" y1="20" x2="212" y2="500"/>
+        <line x1="588" y1="20" x2="588" y2="500"/>
+        <rect x="20" y="190" width="42" height="140"/>
+        <rect x="738" y="190" width="42" height="140"/>
+        <rect x="20" y="130" width="88" height="260"/>
+        <rect x="692" y="130" width="88" height="260"/>
+      </g>
+      <path class="trace" fill="none" d="M110 300 C 170 240, 230 330, 300 270 S 420 150, 480 220 S 560 380, 620 300 S 690 190, 730 240" pathLength="1"/>
+      <circle class="trace-end" cx="730" cy="240" r="7"/>
+    </svg>
+  </section>
+
+    <!-- 01 INTRODUCTION -->
+  <section id="intro" class="section">
+    <div class="wrap">
+      <h2>Technology in the GAA</h2>
+      <p class="lede">How technology has changed Gaelic football and why teams collect player performance information.</p>
+
+      <div class="body">
+        <p>Not long ago, judging a player in the GAA came down to a manager's opinion. Managers relied on experience and what they saw from the sideline, and teams kept their own statistics by hand with pen and paper. A manager's judgement was often the main way a player was assessed.</p>
+
+        <p>That judgement still matters, and so does manual recording, but there is now far more information behind it. Cameras such as Veo have made it cheaper and easier for clubs to film and review matches. Teams can watch back their performances, tag events and see where they need to improve.</p>
+
+                 <p>I saw this change happen myself. Coming up through the youth ranks, where I played at Division 3 level, there was nothing like it. It was the manager's eyes and nothing else, and there were barely any manual stats either. When I went up to senior with the Dreadnots, who play Division 1, it was my first year and Veo still wasn't fully accessible. Stats were recorded by pen and paper and then put into Excel sheets, and people were brought in at pre-season to track our running.</p>
+
+        
+                 <p>In my second year in senior, that changed. Veo and Performa came in, and the stats started to explode, with running, jumping and all sorts of other numbers now available. Now I'm playing U21s, and we have Veo as well. The streaming service Clubber is even showing some games in our league. It wasn't one of ours, but it shows how far the technology has spread. Even minor teams have had Veo for a while, and they have stats that we never had when I was younger. As far as I know, county teams have had this kind of technology since around 2015, but it is only now breaking through at club level, and even at the smallest level teams have some form of Veo and some form of stats.</p>
+        
+                 <p>Platforms such as Performa Sports take this further by storing and organising the data. Coaches can code a game live on an iPad, build video playlists and share the analysis with players, who have their own accounts to view it. Everything is backed up to a central database that builds up a record across seasons. That helps teams and players track performance over time, but it also means a lot of personal information is stored in one place.</p>
+
+        <p>Wearable technology adds a different kind of information. GPS trackers and smartwatches record distance covered, running speed and overall physical activity, which gives coaches a picture of each player's workload. Match analysis answers different questions, such as who the best shooters are, where players shoot from and how often they score.</p>
+
+        <h3>Why teams collect it</h3>
+        <p>Together, this lets teams spot strengths and weaknesses and decide what each player needs to work on. Workload data helps managers and S&amp;C staff manage training load and reduce the risk of injury, and match statistics feed into selection decisions.</p>
+
+        <p class="pull">But statistics don't tell the whole story. A player can have low numbers and still make an important contribution. Work rate, leadership and decision-making don't show up well in a spreadsheet, and judging players mainly on numbers risks overlooking them.</p>
+
+        <p>That leads to the question this website explores. Once all this information has been collected, who controls it? Does it belong to the player, the club, the county or the company that provides the technology? And should players have a say in how it is stored, shared and used?</p>
+      </div>
+
+      <aside class="aside">
+        <h3>Key question</h3>
+        <p>Who should control a player's data once it has been collected?</p>
+      </aside>
+    </div>
+  </section>
+
+   <!-- 02 TECHNOLOGY -->
+  <section id="technology" class="section tint">
+    <div class="wrap wide">
+      <h2>The technology</h2>
+      <p class="lede">What each tool collects and how it is used.</p>
+      <div class="grid">
+
+        <article class="item">
+          <h3>STATSports</h3>
+          <p>A GPS tracker worn in a vest during training and matches. STATSports make the Apex tracker and the software coaches use to review the data, and the Apex range includes versions aimed at GAA teams.</p>
+          <dl class="facts">
+            <dt>Collects</dt>
+            <dd>Distance, speed, heart rate, accelerations and other measures of physical load.</dd>
+            <dt>Used for</dt>
+            <dd>Managing workload, comparing players' physical output and spotting injury risk.</dd>
+            <dt>Data question</dt>
+            <dd class="todo">Check STATSports' privacy policy: who is the data controller, and where is the data stored?</dd>
+          </dl>
+        </article>
+
+        <article class="item">
+          <h3>PlayerTek</h3>
+          <p>A GPS pod made by Catapult, worn on the upper back in a fitted base layer. It is aimed at sub-elite and amateur teams and syncs to an app.</p>
+          <dl class="facts">
+            <dt>Collects</dt>
+            <dd>Distance, top speed, sprint distance, number of sprints, impacts, power output, intensity, workload and GPS heat maps.</dd>
+            <dt>Used for</dt>
+            <dd>Tracking workload and comparing players' physical performance over time.</dd>
+            <dt>Data question</dt>
+            <dd class="todo">Check Catapult's privacy policy: who is the data controller, and where is the data stored?</dd>
+          </dl>
+        </article>
+
+        <article class="item">
+          <h3>Veo</h3>
+          <p>An AI camera that records the whole pitch automatically with no camera operator, and it works for GAA football and hurling. Footage is uploaded to Veo's platform, where coaches and players can review it.</p>
+          <dl class="facts">
+            <dt>Collects</dt>
+            <dd>Full match video. Users can zoom in on any player after the game and cut their own clips.</dd>
+            <dt>Used for</dt>
+            <dd>Reviewing performances, tagging key moments and sharing clips with players.</dd>
+            <dt>Data question</dt>
+            <dd class="todo">Footage shows identifiable players, so check Veo's privacy policy and who at the club can see or share it.</dd>
+          </dl>
+        </article>
+
+        <article class="item">
+          <h3>Strength and conditioning</h3>
+          <p>Not a single product but the testing and monitoring done by S&amp;C staff.</p>
+          <dl class="facts">
+            <dt>Collects</dt>
+            <dd class="todo">Gym lifts, jump and sprint tests, wellness questionnaires. Add what Louth's S&amp;C staff actually record.</dd>
+            <dt>Used for</dt>
+            <dd class="todo">Tracking fitness, planning training and deciding when players are ready to return from injury.</dd>
+            <dt>Data question</dt>
+            <dd class="todo">Wellness questionnaires can include sleep, mood and soreness, which may count as health data. Check the GDPR rules in the next section.</dd>
+          </dl>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+    <!-- 03 LAW -->
+  <section id="law" class="section">
+    <div class="wrap">
+      <h2>Legal issues: GDPR and data protection</h2>
+      <p class="lede">Personal data, sensitive health data, consent, access, retention and deletion.</p>
+
+      <dl class="terms">
+
+        <div>
+          <dt>Personal data</dt>
+          <dd>
+            <p>Under Article 4(1) of the GDPR, personal data is any information relating to an identified or identifiable person.</p>
+            <p class="gaa"><strong>In the GAA:</strong> a GPS session saved under a player's name is personal data. So is Veo footage in which a player can be recognised, and so are fitness test scores or a player ID that can be traced back to them.</p>
+          </dd>
+        </div>
+
+        <div>
+          <dt>Health data</dt>
+          <dd>
+            <p>Article 9 gives extra protection to special categories of personal data, and data concerning health is one of them. Article 4(15) defines it as data about a person's physical or mental health. To process it, an organisation needs a normal lawful basis under Article 6 and a separate condition under Article 9, such as explicit consent.</p>
+            <p class="gaa"><strong>In the GAA:</strong> heart rate, injury records, return-to-play decisions and wellness questionnaires could count as health data, depending on what they reveal. It is less clear whether a figure such as total distance does. Players I interviewed did not see their data as sensitive, but the law may treat some of it differently.</p>
+          </dd>
+        </div>
+
+        <div>
+          <dt>Consent</dt>
+          <dd>
+            <p>Under Article 4(11), consent has to be freely given, specific, informed and unambiguous. Recital 43 says it is presumed not to be freely given where there is a clear imbalance of power between the person and the organisation. The European Data Protection Board has said employers should be cautious about relying on consent, because staff may fear consequences if they refuse.</p>
+            <p class="gaa"><strong>In the GAA:</strong> players are not usually employees, but a player who thinks refusing to wear a tracker could affect selection may feel the same pressure. If that is the case, consent may not be freely given. The comparison with employment is an argument and not a settled rule, so say so in your write-up.</p>
+          </dd>
+        </div>
+
+        <div>
+          <dt>Being informed</dt>
+          <dd>
+            <p>Organisations must tell people what they do with their data, including the purposes, who receives it and how long it is kept (Articles 13 and 14).</p>
+            <p class="gaa"><strong>What players told me:</strong> both Dermot and James said they were never told where their data is stored or what happens to it.</p>
+          </dd>
+        </div>
+
+        <div>
+          <dt>Access</dt>
+          <dd>
+            <p>Article 15 gives people the right to ask for a copy of the personal data an organisation holds about them, along with details of how it is used. The organisation must reply within one month, which can be extended by up to two more months for complex requests.</p>
+            <p class="gaa"><strong>In the GAA:</strong> a player can ask for their data, but who do they ask: the club, the county board or the software provider? That depends on who counts as the data controller.</p>
+          </dd>
+        </div>
+
+        <div>
+          <dt>Retention</dt>
+          <dd>
+            <p>The storage limitation principle (Article 5(1)(e)) says personal data should be kept no longer than is necessary for its purpose. The GDPR does not set a fixed period, so organisations have to decide one and justify it.</p>
+            <p class="gaa"><strong>In the GAA:</strong> neither interviewee knew how long their data is kept. James also said reports came as PDFs by email or WhatsApp, so copies can exist outside any retention schedule. What should happen to a player's data when they leave the panel?</p>
+          </dd>
+        </div>
+
+        <div>
+          <dt>Deletion</dt>
+          <dd>
+            <p>Article 17 gives people the right to have their data erased in certain situations, such as when it is no longer needed or when consent is withdrawn. It is not absolute. Article 17(3) lists exceptions, including legal obligations and legal claims.</p>
+            <p class="gaa"><strong>In the GAA:</strong> deleting is harder in practice. Copies may sit on players' phones, match footage shows other players too, and providers may keep backups.</p>
+          </dd>
+        </div>
+
+      </dl>
+
+      <aside class="aside">
+        <h3>Who enforces this in Ireland?</h3>
+        <p>The Data Protection Commission, set up under the Data Protection Act 2018. This page explains the law for a college project and is not legal advice.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 04 CONTROL (interactive) -->
+  <section id="control" class="section dark">
+    <div class="wrap wide">
+      <h2>Who controls the data?</h2>
+      <p class="lede">Choose a party to see what it can claim and what it owes the player.</p>
+
+      <div class="tabs" role="tablist" aria-label="Parties that hold player data">
+        <button role="tab" id="tab-player" aria-controls="panel-player" aria-selected="true">Player</button>
+        <button role="tab" id="tab-club" aria-controls="panel-club" aria-selected="false" tabindex="-1">Club</button>
+        <button role="tab" id="tab-county" aria-controls="panel-county" aria-selected="false" tabindex="-1">County board</button>
+        <button role="tab" id="tab-provider" aria-controls="panel-provider" aria-selected="false" tabindex="-1">Software provider</button>
+      </div>
+
+       <div class="panel" role="tabpanel" id="panel-player" aria-labelledby="tab-player">
+        <h3>The player</h3>
+
+        <h4>Their case</h4>
+        <p>The data is about their body and their performance, and the GDPR treats them as the data subject. They are the person most affected if it is wrong, widely shared or used against them in selection.</p>
+
+        <h4>What the law gives them</h4>
+        <ul>
+          <li>To be told what is collected, why, and how long it is kept (Articles 13 and 14)</li>
+          <li>To see their data and get a copy (Article 15)</li>
+          <li>To have wrong data corrected (Article 16)</li>
+          <li>To ask for erasure or restriction in some cases (Articles 17 and 18)</li>
+          <li>To receive their data in a reusable format (Article 20)</li>
+          <li>To object to some processing (Article 21)</li>
+        </ul>
+
+        <h4>What they owe</h4>
+        <p>Players are not the controller, but they handle data too. Reports sent as PDFs over WhatsApp or email end up on personal phones, and some of that data is about teammates. Players have a responsibility to keep it private and not pass it on.</p>
+
+        <h4>Where it gets difficult</h4>
+        <p>The GDPR gives rights over personal data, not ownership of it. A player cannot simply take their data away or stop a team using it, and some data, such as match footage, also shows other players.</p>
+
+        <p class="evidence"><strong>What players told me:</strong> neither interviewee claimed sole ownership. Dermot said the data should be Louth GAA's because it records their training sessions, and James felt it belonged to Louth management and players.</p>
+      </div>
+
+      <!-- CLUB -->
+      <div class="panel" role="tabpanel" id="panel-club" aria-labelledby="tab-club" hidden>
+        <h3>The club</h3>
+
+        <h4>Their case</h4>
+        <p>Clubs decide why and how data is collected at club level, such as Veo footage and match statistics. They organise training, answer for players' welfare and pick the teams. The GAA's own guidance says clubs are data controllers.</p>
+
+        <h4>What they owe the player</h4>
+        <ul>
+          <li>Tell players what is collected, why and who sees it</li>
+          <li>Have a lawful basis, and an extra condition for health data</li>
+          <li>Keep the data secure and delete it when it is no longer needed</li>
+          <li>Respond to access and deletion requests</li>
+        </ul>
+
+        <h4>Where it gets difficult</h4>
+        <p>Clubs are run largely by volunteers, so putting these rules into practice can be hard. The GAA's guidance accepts that a club can supply a copy of data from GAA systems, but it is not always possible to retrieve data held on third-party systems. Footage may also include underage players, which raises extra safeguarding questions.</p>
+        <p class="evidence"><strong>My experience at club level:</strong> on the Dreadnots senior team, the people who could see the match footage and stats were the panel of about 30 players, the three coaches and a stats man. After a game, or during a training session, we would review the Veo footage together, and the coaches tagged the parts they wanted to show us.</p>
+        <p class="evidence">Performa worked differently. The stats man tagged the events in each game, such as who made which tackle, and then texted us that the game had been uploaded. Everyone with access, which meant all the players, managers, selectors and stats men, could watch the game and look at their own stats. If we spotted something wrong, we could tell them and they would change it. A game on Saturday was usually uploaded by Monday, and on Tuesday the coaches went through the key parts with us in person at training.</p>
+                <p class="evidence">We were never told how the footage and stats are used. All I knew was that Veo stores the footage, as the processor. Beyond that it was up to the coaches to decide what to do with the videos, and players had little say. Captains perhaps had a bit more input into who saw what. On Performa, players could only see their own stats, not the team's or each other's.</p>
+        <p class="evidence">Footage can also travel between clubs. Before a championship game, we were able to ask another club's manager for their Veo recording of a match, and they gave it to us. We have shared our own footage with rival teams in the same way. to my knowledge, nobody asked the players for their view when this happened.</p>
+      
+      </div>
+        <!-- COUNTY BOARD -->
+      <div class="panel" role="tabpanel" id="panel-county" aria-labelledby="tab-county" hidden>
+        <h3>The county board</h3>
+
+        <h4>Their case</h4>
+        <p>The county board runs the county panel, appoints the management and backroom staff, and pays for the technology. It needs the data for selection, workload and welfare. The GAA says each club, county or provincial board is accountable for how it collects, uses and stores information, and its privacy statement describes the GAA as joint controller alongside clubs in some cases.</p>
+
+        <h4>What they owe the player</h4>
+        <ul>
+          <li>The same duties as a club: transparency, security, lawful basis and respect for player rights</li>
+          <li>Clear rules on who in management and backroom can see which data</li>
+          <li>A defined process for what happens to data when a manager or a player leaves</li>
+        </ul>
+
+        <h4>Where it gets difficult</h4>
+        <p>County panels have many people around them: managers, selectors, analysts, S&amp;C staff and providers. The GAA's membership privacy notice says certain officers of county committees, provincial councils and Central Council can access membership data for administration. That notice covers membership data, not tracking data, so it is worth asking whether anything similar exists for tracking.</p>
+
+        <p class="evidence"><strong>What players told me:</strong> both interviewees said they were never told where their data is stored or what happens to it. Both thought of it as belonging to Louth.</p>
+        <p class="evidence"><span class="todo">Check whether Louth GAA publishes a privacy notice and who the contact is.</span></p>
+      </div>
+
+      <!-- SOFTWARE PROVIDER -->
+      <div class="panel" role="tabpanel" id="panel-provider" aria-labelledby="tab-provider" hidden>
+        <h3>The software provider</h3>
+
+        <h4>Their case</h4>
+        <p>Providers build and run the platform, hold the servers and own the software. They need some data to deliver the service and to improve their product.</p>
+
+        <h4>Controller or processor?</h4>
+        <p>The key question is whether the provider decides why the data is used (a controller) or only acts on the customer's instructions (a processor).</p>
+        <ul>
+          <li><strong>Veo:</strong> for recordings, Veo says the customer is the controller and Veo is the processor, and it refers questions from the people filmed back to the customer. It also acts as controller for some purposes of its own.</li>
+          <li><strong>STATSports:</strong> its privacy notice names STATSports Group Limited as a data controller for people who use its website, software, app and devices. The notice dates from August 2018, so check whether it still applies to how a county panel uses the platform.</li>
+        </ul>
+
+        <h4>What they owe</h4>
+        <p>Security, processing only on the customer's instructions where they are a processor, and deleting data when the customer asks. Veo says a data processing agreement governs its relationship with customers.</p>
+
+        <h4>Where it gets difficult</h4>
+        <p>Players do not sign up to provider terms themselves. The club or county does. Providers can also change hands: Sony has acquired STATSports Group and described the aim as building on athlete tracking technology to turn sports data into products. A player's data could end up held by a different company from the one they first heard of.</p>
+
+        </div>
+
+      <div class="callout">
+        <h3>When a player leaves the panel</h3>
+        <p>The GDPR does not set one answer. The controller decides how long to keep data, but it has to be able to justify keeping it, and a former player can still ask for access or erasure, subject to the exceptions.</p>
+        <p>In practice, the players I spoke to had no clear answer. James, who retired after 14 seasons, said he was never told what happens to his data, and that reports he received as PDFs could have been saved by players if they wanted.</p>
+       </div>
+    </div>
+  </section>
+
+    <!-- 05 PLAYERS -->
+  <section id="players" class="section">
+    <div class="wrap wide">
+      <h2>The players' perspective</h2>
+      <p class="lede">Interviews with current and former county players, question by question.</p>
+
+      <div class="participants">
+
+        <!-- ANTHONY WILLIAMS: uncomment if he answers
+        <figure class="player">
+          <div class="photo">
+            <img src="images/anthony-williams.avif" alt="Anthony Williams in a Louth jersey carrying the ball" width="544" height="427">
+          </div>
+          <figcaption>
+            <strong>Anthony Williams</strong>
+            Current Louth player, 12 seasons
+            <small class="todo">Photo credit</small>
+          </figcaption>
+        </figure>
+        -->
+
+        <figure class="player">
+          <div class="photo">
+            <img src="images/dermot.avif" alt="Dermot Campbell in a Louth jersey carrying the ball" width="640" height="419">
+          </div>
+          <figcaption>
+            <strong>Dermot Campbell</strong>
+            Current Louth player, 8 seasons
+          </figcaption>
+        </figure>
+
+        <figure class="player">
+          <div class="photo trim">
+            <img src="images/james-claff.jpg" alt="James Califf, Louth goalkeeper, holding the ball during a Leinster championship match" width="991" height="640">
+          </div>
+          <figcaption>
+            <strong>James Califf</strong>
+            Retired Louth player, 14 seasons
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Replace each question's wording with exactly what you asked. -->
+      <article class="qa">
+        <h3><span class="q-num">1</span><span class="todo">What do you think of the amount of performance data collected on players?</span></h3>
+        <div class="answers">
+
+          <!-- ANTHONY WILLIAMS: uncomment if he answers
+          <div class="answer pending">
+            <h4>Anthony Williams</h4>
+            <p class="todo">Answer pending.</p>
+          </div>
+          -->
+
+          <div class="answer">
+            <h4>Dermot Campbell</h4>
+            <p>I feel like it's very useful and personally I love having access to all the different bits of data. It helps you know where you're at at certain stages of the season, and you can compare yourself to others in the team or in your position. It provides extra motivation in training and games sometimes.</p>
+          </div>
+          <div class="answer">
+            <h4>James Califf</h4>
+            <p>I find the amount of data is sometimes unnecessary. I have no issue with performance-relevant data like video analysis and some GPS data to manage workload, but I find some analysis can just be for the sake of metrics with no game relevance.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="qa">
+        <h3><span class="q-num">2</span><span class="todo">Who do you think the data belongs to?</span></h3>
+        <div class="answers">
+
+          <!-- ANTHONY WILLIAMS: uncomment if he answers
+          <div class="answer pending">
+            <h4>Anthony Williams</h4>
+            <p class="todo">Answer pending.</p>
+          </div>
+          -->
+
+          <div class="answer">
+            <h4>Dermot Campbell</h4>
+            <p>I feel like the data should be Louth GAA's because it's recording our specific training sessions.</p>
+          </div>
+          <div class="answer">
+            <h4>James Califf</h4>
+            <p>Never crossed my mind. We always had access to the analysis reports. Felt it belonged to Louth management and players.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="qa">
+        <h3><span class="q-num">3</span><span class="todo">Were you ever told where your data goes or how it is stored?</span></h3>
+        <div class="answers">
+
+          <!-- ANTHONY WILLIAMS: uncomment if he answers
+          <div class="answer pending">
+            <h4>Anthony Williams</h4>
+            <p class="todo">Answer pending.</p>
+          </div>
+          -->
+
+          <div class="answer">
+            <h4>Dermot Campbell</h4>
+            <p>No, I've no recollection of ever being told where the information goes or is stored.</p>
+          </div>
+          <div class="answer">
+            <h4>James Califf</h4>
+            <p>No. I never heard what happened to the data or how it was managed or stored after distribution.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="qa">
+        <h3><span class="q-num">4</span>Say over your data, and after leaving the panel</h3>
+        <div class="answers">
+
+          <!-- ANTHONY WILLIAMS: uncomment if he answers
+          <div class="answer pending">
+            <h4>Anthony Williams</h4>
+            <p class="asked todo">Question to be confirmed.</p>
+            <p class="todo">Answer pending.</p>
+          </div>
+          -->
+
+          <div class="answer">
+            <h4>Dermot Campbell</h4>
+            <p class="asked">Do you think players should have more say in how their data is collected and used? Should players be able to see everything collected about them, request that certain information is deleted, or refuse certain types of tracking?</p>
+            <p>I suppose we should be informed of everything in terms of where it goes, where it's stored and where it might be used, to at least keep us informed. However, in my opinion there isn't data there that is deemed sensitive or would need to be kept completely private, so I would have no problem with my data being shared as long as I knew beforehand. I would never feel the need to refuse certain types of tracking.</p>
+          </div>
+          <div class="answer">
+            <h4>James Califf</h4>
+            <p class="asked">Since leaving the Louth panel, have you ever been told what happens to the performance data collected about you? Do you think players should still have access to their data and some control over it after leaving the county setup?</p>
+            <p>Have never been told this, but we would have received PDF files at the time with the data via email or WhatsApp, so it could have been saved by players if they wanted.</p>
+          </div>
+        </div>
+      </article>
+
+      <div class="wrap-inner">
+        <h3>Current and former players compared</h3>
+                <p>Dermot, a current player, and James, who has retired, agree on more than they differ. Both were never told where their data is stored or what happens to it. Both see the data as belonging mainly to Louth, with James adding that players share it. Neither objects to tracking itself: Dermot welcomes it, and James has no problem with video analysis and GPS for managing workload.</p>
+
+        <p>They differ in tone. Dermot is enthusiastic. He values seeing where he stands, comparing himself with teammates and the extra motivation it gives, and he would happily have his data shared as long as he knew beforehand. James is more critical, saying some analysis is "for the sake of metrics" with no game relevance, which echoes the point that numbers do not capture everything a player contributes.</p>
+
+        <p>James's answer adds something Dermot's cannot: what the position looks like after a player leaves. He said he has never been told what happens to the data. His only mention of access was that reports arrived as PDFs by email or WhatsApp, which players could have saved. That suggests that what a former player keeps depends on what they happened to save at the time, not on any set process. A current player like Dermot has the data in front of him and can see it. A retired player has no way to know what is still held, or where. This is a small sample, so it is a pattern worth noting and not proof, but it supports the recommendation to set clear rules for when a player leaves.</p></div>
+    </div>
+  </section>
+
+    <!-- 06 ETHICS -->
+  <section id="ethics" class="section tint">
+    <div class="wrap wide">
+      <h2>Ethical issues</h2>
+      <p class="lede">Do the benefits of tracking outweigh the privacy concerns?</p>
+
+      <article class="ethic">
+        <h3>Deontology</h3>
+        <div>
+          <p>Deontology judges actions by whether they follow moral duties, whatever the outcome. In Kant's version, people must be treated as ends in themselves and never merely as a means to someone else's goal. That points to duties of honesty, respect for autonomy, genuine consent and telling people how their data is used.</p>
+          <p class="applied"><strong>Applied to the GAA:</strong> if a player is expected to wear a tracker, cannot realistically refuse without risking selection, and is never told where the data goes, they are being used as a means to team success. Dermot said he would have no problem with his data being shared as long as he knew beforehand. James said nobody ever told him what happens to it. A deontologist would say the duty to inform applies even to players who would not mind, because the duty does not depend on how relaxed players are. Sharing match footage with rival teams without asking the players raises the same problem.</p>
+          <p class="applied"><strong>Verdict:</strong> the tracking itself is not the problem. The lack of honest information and real choice is.</p>
+        </div>
+      </article>
+
+      <article class="ethic">
+        <h3>Utilitarianism</h3>
+        <div>
+          <p>Utilitarianism says the right action is the one that produces the greatest overall good. The task is to add up the benefits and harms for everyone affected.</p>
+          <p class="applied"><strong>Benefits:</strong> managing workload and reducing injury risk, giving players feedback, and making selection less dependent on one manager's opinion. Dermot said having his data helped him see where he stood and gave him extra motivation.</p>
+          <p class="applied"><strong>Costs:</strong> loss of privacy, pressure from constant comparison, judging players on numbers that miss work rate and leadership, and the risk of data being shared or kept too long. James thought some analysis exists for the sake of metrics, with no game relevance.</p>
+          <p class="applied"><strong>Weighing it:</strong> on a simple count, the benefits probably win, especially for data like distance and speed that players do not see as sensitive. But a utilitarian would also notice that telling players how data is used costs almost nothing, so not doing it is hard to justify. The theory has a weakness here too: it can let the majority's benefit outweigh the privacy of a minority who are uncomfortable, and I only spoke to three players.</p>
+        </div>
+      </article>
+
+      <article class="ethic">
+        <h3>Professional ethics</h3>
+        <div>
+          <p>The ACM Code of Ethics and Professional Conduct sets out duties for people who build and run computing systems. Several principles apply to tracking platforms and the people who manage them.</p>
+          <ul>
+            <li><strong>1.2 Avoid harm:</strong> consider the impact on everyone affected and minimise harm.</li>
+            <li><strong>1.4 Be fair:</strong> decisions, such as selection, should be fair, with a way to challenge them.</li>
+            <li><strong>1.6 Respect privacy:</strong> understand the rights and responsibilities that come with collecting and using personal information.</li>
+            <li><strong>1.7 Honour confidentiality:</strong> do not pass information on without good reason.</li>
+            <li><strong>2.3 Know and respect existing rules:</strong> follow laws such as the GDPR.</li>
+          </ul>
+          <p class="applied"><strong>Applied to the GAA:</strong> coaches, analysts and S&amp;C staff are not computing professionals, but the same duties fit them. The ACM Code applies directly to the people who design and run the platforms. Coaches decided who saw footage, and forwarding a recording to a rival may conflict with confidentiality. A good professional would tell players what is collected, keep it only as long as needed and let them see and correct it.</p>
+           </div>
+      </article>
+
+      <aside class="aside">
+        <h3>Weighing it up</h3>
+        <p>On balance, the benefits of tracking outweigh the privacy concerns, but only if it is done openly. The players I spoke to value the data and do not see most of it as sensitive. The ethical weakness is in how it is handled: players were not told where data is stored or how long it is kept, and match footage can pass to rivals without their say. Clear information, simple choices and a plan for when a player leaves would fix most of it.</p>
+      </aside>
+    </div>
+  </section>
+
+    <!-- 07 CONCLUSION -->
+  <section id="conclusion" class="section">
+    <div class="wrap">
+      <h2>Conclusion and recommendations</h2>
+      <p class="lede">What should change, and how sporting organisations can handle player data more responsibly.</p>
+
+      <div class="body">
+        <p>Control of player data should sit with the organisation that decides why it is collected: the county board for panel data and the club for club data. Under the GDPR that organisation is the controller, so it is the one that can be held to account. Software providers should act on its instructions and not use players' data for their own purposes without clear terms. But control does not mean the player has no say. The players I interviewed assumed the data belongs to Louth, and most of it did not worry them, yet none of them had been told where it is stored, how long it is kept or who it is shared with. The best answer to "who controls the data?" is shared control with clear roles: the organisation is responsible, the provider is a processor, and the player keeps real rights to know, see, correct and have a say in sharing.</p>
+
+        <h3>Recommendations</h3>
+        <ol class="recs">
+          <li>
+            <strong>Tell players at the start of the season.</strong>
+            Give every player a short, plain notice covering what is collected, who can see it, where it is stored, how long it is kept and whether it is shared. This fixes the problem that came up in every interview.
+          </li>
+          <li>
+            <strong>Name who is responsible, and have a contact.</strong>
+            Each club and county should say who the controller is and who players can ask for access or deletion. The GAA already gives clubs guidance on membership data, and it should issue similar guidance for performance tracking data.
+          </li>
+          <li>
+            <strong>Set rules for when a player leaves.</strong>
+            Decide how long data is kept, offer the player a copy and delete what is no longer needed. Neither Louth player I spoke to knew what happens to their data after they leave.
+          </li>
+          <li>
+            <strong>Control sharing.</strong>
+            Do not send footage or statistics to other teams, or around by WhatsApp or email, without the players' agreement. Use platforms with access controls. Performa's setting that lets players see only their own stats is a good model.
+          </li>
+          <li>
+            <strong>Collect less, and take extra care with health data.</strong>
+            Collect only what has a clear use in training or games, and treat heart rate, injury and wellness information as sensitive. Do not make tracking a hidden condition of selection.
+          </li>
+        </ol>
+      </div>
+
+      <aside class="aside">
+        <h3>Limits of this project</h3>
+        <p>I interviewed three players from one county, and I could not find Louth GAA's own privacy documents. The findings show a pattern but do not prove how every county handles player data. </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap wide">
+    <h3>Sources</h3>
+    <ul class="refs">
+         <ul class="refs">
+      <li>ACM (2018) <em>ACM Code of Ethics and Professional Conduct</em>. Available at: <a href="https://acm.org/about-acm/acm-code-of-ethics-and-professional-conduct">https://acm.org/about-acm/acm-code-of-ethics-and-professional-conduct</a>.</li>
+
+      <li>Athletic Business (n.d.) <em>Catapult Sports launches PLAYERTEK targeted toward amateur clubs, aspiring professional sports players</em>. Available at: <a href="https://www.athleticbusiness.com/industry-press-room/article/15150400/catapult-sports-launches-playertek-targeted-toward-amateur-clubs-aspiring-professional-sports-players">https://www.athleticbusiness.com/industry-press-room/article/15150400/catapult-sports-launches-playertek-targeted-toward-amateur-clubs-aspiring-professional-sports-players</a>.</li>
+
+      <li><em>Data Protection Act 2018</em> (No. 7 of 2018). Available at: <a href="https://revisedacts.lawreform.ie/eli/2018/act/7/front/revised/en/html">https://revisedacts.lawreform.ie/eli/2018/act/7/front/revised/en/html</a>.</li>
+
+      <li>Data Protection Commission (n.d.a) <em>What is special category data?</em> Available at: <a href="https://dataprotection.ie/en/faqs/general/what-special-category-data">https://dataprotection.ie/en/faqs/general/what-special-category-data</a>.</li>
+
+      <li>Data Protection Commission (n.d.b) <em>The right of access</em>. Available at: <a href="https://dataprotection.ie/en/individuals/know-your-rights/right-access-information">https://dataprotection.ie/en/individuals/know-your-rights/right-access-information</a>.</li>
+
+      <li>European Data Protection Board (2020) <em>Guidelines 05/2020 on consent under Regulation 2016/679</em>. Available at: <a href="https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en">https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en</a>.</li>
+
+      <li>European Union (2016) <em>Regulation (EU) 2016/679 of the European Parliament and of the Council (General Data Protection Regulation)</em>. Official Journal of the European Union, L 119. Available at: <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">https://eur-lex.europa.eu/eli/reg/2016/679/oj</a>.</li>
+
+      <li>Gaelic Athletic Association (n.d.a) <em>Data protection</em>. Available at: <a href="https://www.gaa.ie/article/data-protection">https://www.gaa.ie/article/data-protection</a>.</li>
+
+      <li>Gaelic Athletic Association (n.d.b) <em>FOIREANN data protection notification</em>, 6 March 2024. Available at: <a href="https://www.gaa.ie/search/crawl/news/foireann-data-protection-notification">https://www.gaa.ie/search/crawl/news/foireann-data-protection-notification</a>.</li>
+
+      <li>Gaelic Athletic Association (n.d.c) <em>Privacy statement</em>. Available at: <a href="https://gaa.ie/privacy-statement">https://gaa.ie/privacy-statement</a>.</li>
+
+      <li>Gaelic Athletic Association (n.d.d) Available at: <a href="https://www.gaa.ie/api/pdfs/image/upload/pdqslztfrb9fvoe3mu5m.pdf">https://www.gaa.ie/api/pdfs/image/upload/pdqslztfrb9fvoe3mu5m.pdf</a>.</li>
+
+      <li>Gaelic Athletic Association (n.d.e) Available at: <a href="https://www.gaa.ie/api/pdfs/image/upload/wclp4a8u20phdzleptmf.pdf">https://www.gaa.ie/api/pdfs/image/upload/wclp4a8u20phdzleptmf.pdf</a>.</li>
+
+      <li>Performa Sports (n.d.) <em>Ramor United case study</em>. Available at: <a href="https://performasports.com/case-studies/ramor-united">https://performasports.com/case-studies/ramor-united</a>.</li>
+
+      <li>Soccerscene (n.d.) <em>Veo: recording and analysing football matches with AI-driven cameras</em>. Available at: <a href="https://soccerscene.com.au/veo-recording-and-analysing-football-matches-with-ai-driven-cameras/">https://soccerscene.com.au/veo-recording-and-analysing-football-matches-with-ai-driven-cameras/</a>.</li>
+
+      <li>Sony Group Corporation (2025) <em>Sony acquires STATSports Group to bolster its sports data business with athletes' performance tracking technologies</em>. Available at: <a href="https://pro.sony/ue_US/press/statsports-acquisition">https://pro.sony/ue_US/press/statsports-acquisition</a>.</li>
+
+      <li>Sports Business Daily (2017) Available at: <a href="https://www.sportsbusinessdaily.com/Daily/Issues/2017/06/14/Technology/catapult-player-tech-wearable-tech-amateur-sports.aspx">https://www.sportsbusinessdaily.com/Daily/Issues/2017/06/14/Technology/catapult-player-tech-wearable-tech-amateur-sports.aspx</a>.</li>
+
+      <li>STATSports (2018) <em>STATSports privacy notice</em>. Available at: <a href="https://pro.statsports.com/?p=27791">https://pro.statsports.com/?p=27791</a>.</li>
+
+      <li>STATSports (n.d.a) <em>Apex Coach Series: bridging the gap between professional GPS analysis and the GAA</em>. Available at: <a href="https://statsports.com/article/apex-coach-series-bridging-the-gap-between-professional-gps-analysis-and-the-gaa">https://statsports.com/article/apex-coach-series-bridging-the-gap-between-professional-gps-analysis-and-the-gaa</a>.</li>
+
+      <li>STATSports (n.d.b) <em>Powering the best GAA teams</em>. Available at: <a href="https://statsports.com/sonra/gaa">https://statsports.com/sonra/gaa</a>.</li>
+
+      <li>Trusted Reviews (n.d.) Available at: <a href="https://www.trustedreviews.com/reviews/playertek-sensor">https://www.trustedreviews.com/reviews/playertek-sensor</a>.</li>
+
+      <li>Veo Technologies ApS (n.d.a) <em>Information regarding Veo's data protection role</em>. Available at: <a href="https://www.veo.com/legal/information-regarding-veos-data-protection-role">https://www.veo.com/legal/information-regarding-veos-data-protection-role</a>.</li>
+
+      <li>Veo Technologies ApS (n.d.b) <em>Other sports</em>. Available at: <a href="https://www.veo.com/sport/other-sports">https://www.veo.com/sport/other-sports</a>.</li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
